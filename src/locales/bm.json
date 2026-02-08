@@ -1,0 +1,116 @@
+
+{
+  "app": {
+    "name": "IoFarm ML",
+    "tagline": "Sɛnɛkɛ labɛnni Mali la"
+  },
+  "auth": {
+    "login": "Don",
+    "register": "I tɔgɔ sɛbɛn",
+    "logout": "Bɔ",
+    "phone": "Telefɔni nimoro",
+    "password": "Daɲɛgafe",
+    "name": "I tɔgɔ",
+    "confirmPassword": "Daɲɛgafe lasegin",
+    "loginButton": "Don",
+    "registerButton": "Tɔgɔ sɛbɛn",
+    "forgotPassword": "I ye i ka daɲɛgafe ɲini wa?",
+    "noAccount": "I tɛ i ka konto sɔrɔ wa?",
+    "hasAccount": "I bɛ ni konto ye wa?"
+  },
+  "dashboard": {
+    "title": "Kunnafonidiso",
+    "welcome": "I ni ce",
+    "myFarms": "N ka foroba",
+    "overview": "Kunnafoni",
+    "stats": "Jatebɔ"
+  },
+  "sensors": {
+    "title": "Capteurs",
+    "moisture": "Dugukolo ji",
+    "temperature": "Funteni",
+    "npk": "Dugukolo fanga",
+    "nitrogen": "Azote",
+    "phosphorus": "Phosphore",
+    "potassium": "Potassium",
+    "status": "Cogoya",
+    "online": "Labɛnnen",
+    "offline": "Dabila",
+    "lastUpdate": "Kunnafoni laban",
+    "battery": "Batiri"
+  },
+  "irrigation": {
+    "title": "Jidon",
+    "start": "Ka jidon daminɛ",
+    "stop": "Ka jidon dabila",
+    "duration": "Waati",
+    "minutes": "Miniti",
+    "automatic": "Otomatiki",
+    "manual": "Bololabolo",
+    "scheduled": "Waati labɛnnen",
+    "active": "Ka kɛ sisan",
+    "history": "Tariku"
+  },
+  "alerts": {
+    "title": "Kunnafoni",
+    "new": "Kunnafoni kura",
+    "unread": "I ma ɲɛ fɔlɔ",
+    "markAsRead": "A jira ko i ye a kalan",
+    "markAllRead": "Bɛɛ jira ko kalanna",
+    "noAlerts": "Kunnafoni si tɛ yen",
+    "types": {
+      "LOW_MOISTURE": "Ji ka dɔgɔ kosɛbɛ",
+      "HIGH_MOISTURE": "Ji ka ca kosɛbɛ",
+      "LOW_NPK": "Dugukolo fanga ka dɔgɔ",
+      "SENSOR_OFFLINE": "Capteur dabila",
+      "IRRIGATION_COMPLETE": "Jidon bannen",
+      "FERTILIZER_NEEDED": "A mago bɛ dugukolo fanga la"
+    }
+  },
+  "farm": {
+    "title": "Foroba",
+    "addFarm": "Foroba kura fara a kan",
+    "editFarm": "Foroba yɛlɛma",
+    "area": "Boloda",
+    "cropType": "Sɛnɛkɛ cogoya",
+    "soilType": "Dugukolo cogoya",
+    "location": "Yɔrɔ",
+    "crops": {
+      "rice": "Malo",
+      "millet": "Sanio",
+      "corn": "Kaba",
+      "cotton": "Koton"
+    },
+    "soilTypes": {
+      "sandy": "Kongoboloda",
+      "clay": "Bɔgɔboloda",
+      "loamy": "Danyɛboloda"
+    }
+  },
+  "common": {
+    "save": "Mara",
+    "cancel": "Bali",
+    "delete": "Bo",
+    "edit": "Yɛlɛma",
+    "add": "Fara a kan",
+    "search": "Ɲinini",
+    "loading": "Ka daminɛ...",
+    "error": "Fili",
+    "success": "A labɛnna!",
+    "confirm": "Lasegin",
+    "back": "Segin",
+    "next": "Nata",
+    "settings": "Labɛncogo",
+    "refresh": "Kura",
+    "offline": "Ɛntɛrinɛti tɛ"
+  },
+  "units": {
+    "percent": "%",
+    "celsius": "°C",
+    "hectares": "ha",
+    "liters": "L",
+    "minutes": "min",
+    "hours": "lɛrɛ",
+    "mgkg": "mg/kg"
+  }
+}

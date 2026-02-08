@@ -1,0 +1,116 @@
+
+{
+  "app": {
+    "name": "IoFarm ML",
+    "tagline": "Agriculture intelligente pour le Mali"
+  },
+  "auth": {
+    "login": "Connexion",
+    "register": "Inscription",
+    "logout": "Déconnexion",
+    "phone": "Numéro de téléphone",
+    "password": "Mot de passe",
+    "name": "Nom complet",
+    "confirmPassword": "Confirmer le mot de passe",
+    "loginButton": "Se connecter",
+    "registerButton": "S'inscrire",
+    "forgotPassword": "Mot de passe oublié ?",
+    "noAccount": "Pas de compte ?",
+    "hasAccount": "Déjà un compte ?"
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "welcome": "Bienvenue",
+    "myFarms": "Mes fermes",
+    "overview": "Vue d'ensemble",
+    "stats": "Statistiques"
+  },
+  "sensors": {
+    "title": "Capteurs",
+    "moisture": "Humidité du sol",
+    "temperature": "Température",
+    "npk": "Niveaux NPK",
+    "nitrogen": "Azote",
+    "phosphorus": "Phosphore",
+    "potassium": "Potassium",
+    "status": "État",
+    "online": "En ligne",
+    "offline": "Hors ligne",
+    "lastUpdate": "Dernière mise à jour",
+    "battery": "Batterie"
+  },
+  "irrigation": {
+    "title": "Irrigation",
+    "start": "Démarrer",
+    "stop": "Arrêter",
+    "duration": "Durée",
+    "minutes": "minutes",
+    "automatic": "Automatique",
+    "manual": "Manuel",
+    "scheduled": "Programmé",
+    "active": "En cours",
+    "history": "Historique"
+  },
+  "alerts": {
+    "title": "Alertes",
+    "new": "Nouvelle alerte",
+    "unread": "Non lues",
+    "markAsRead": "Marquer comme lue",
+    "markAllRead": "Tout marquer comme lu",
+    "noAlerts": "Aucune alerte",
+    "types": {
+      "LOW_MOISTURE": "Humidité faible",
+      "HIGH_MOISTURE": "Humidité élevée",
+      "LOW_NPK": "Nutriments faibles",
+      "SENSOR_OFFLINE": "Capteur hors ligne",
+      "IRRIGATION_COMPLETE": "Irrigation terminée",
+      "FERTILIZER_NEEDED": "Fertilisation nécessaire"
+    }
+  },
+  "farm": {
+    "title": "Ferme",
+    "addFarm": "Ajouter une ferme",
+    "editFarm": "Modifier la ferme",
+    "area": "Surface",
+    "cropType": "Type de culture",
+    "soilType": "Type de sol",
+    "location": "Localisation",
+    "crops": {
+      "rice": "Riz",
+      "millet": "Mil",
+      "corn": "Maïs",
+      "cotton": "Coton"
+    },
+    "soilTypes": {
+      "sandy": "Sableux",
+      "clay": "Argileux",
+      "loamy": "Limoneux"
+    }
+  },
+  "common": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "add": "Ajouter",
+    "search": "Rechercher",
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès !",
+    "confirm": "Confirmer",
+    "back": "Retour",
+    "next": "Suivant",
+    "settings": "Paramètres",
+    "refresh": "Actualiser",
+    "offline": "Hors ligne"
+  },
+  "units": {
+    "percent": "%",
+    "celsius": "°C",
+    "hectares": "ha",
+    "liters": "L",
+    "minutes": "min",
+    "hours": "h",
+    "mgkg": "mg/kg"
+  }
+}
